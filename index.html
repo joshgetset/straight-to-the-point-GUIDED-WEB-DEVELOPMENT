@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Straight To The Point — Archery Booking</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Straight To The Point logo"><span class="logo-text">Straight to the Point</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <div class="nav-actions">
+          <button id="login-button" class="btn-web open-modal" data-target="login">Login</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-home">
+      <div class="hero-carousel" aria-hidden="true">
+        <img class="carousel-slide active" src="assets/images/homepag_image/1.svg" alt="">
+        <img class="carousel-slide" src="assets/images/homepag_image/2.svg" alt="">
+        <img class="carousel-slide" src="assets/images/homepag_image/3.svg" alt="">
+        <img class="carousel-slide" src="assets/images/homepag_image/4.svg" alt="">
+      </div>
+      <div class="container hero-inner">
+        <h1>Welcome to Straight To The Point</h1>
+        <p class="lead">Modern archery lessons and coaching with a forest-inspired, high-energy feel. Book classes, meet instructors, and join a confident, grounded range community.</p>
+        <div class="hero-cta">
+          <a class="btn btn-large" href="classes.html">Explore Classes</a>
+          <button class="btn btn-outline open-modal" data-target="signup">Join Now</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="classes" class="section">
+      <div class="container section-title">
+        <span>Archery Classes</span>
+        <h2>Programs built for every skill level</h2>
+        <p>Choose from beginner lessons, advanced coaching, private sessions, and events designed to sharpen your form and boost confidence.</p>
+      </div>
+      <div class="section-cards container">
+        <article class="card">
+          <h3>Beginner Sessions</h3>
+          <p>Perfect for new archers: stance, aiming, and safety taught in supportive small groups.</p>
+          <a class="btn" href="classes.html">View Class</a>
+        </article>
+        <article class="card">
+          <h3>Advanced Training</h3>
+          <p>Refine accuracy, power, and consistency with drills focused on performance improvement.</p>
+          <a class="btn" href="classes.html">View Class</a>
+        </article>
+        <article class="card">
+          <h3>Private Coaching</h3>
+          <p>One-on-one coaching tailored to your goals, from tournament prep to relaxation practice.</p>
+          <a class="btn" href="classes.html">View Class</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="instructors" class="section">
+      <div class="container section-title">
+        <span>Our Team</span>
+        <h2>Meet the coaches behind every arrow</h2>
+        <p>Our instructors combine experience, patience, and a love of archery to give every student a safe and encouraging experience.</p>
+      </div>
+      <div class="profile-grid container">
+        <article class="profile-card">
+          <div class="profile-image"><img src="assets/instructors/direk.svg" alt="Derek"></div>
+          <h3>Derek</h3>
+          <p>Competitive archery veteran with a calm coaching style and an eye for precision.</p>
+        </article>
+        <article class="profile-card">
+          <div class="profile-image"><img src="assets/instructors/amy.svg" alt="Amy"></div>
+          <h3>Amy</h3>
+          <p>Friendly instructor focused on technique, safety, and empowering first-time archers.</p>
+        </article>
+        <article class="profile-card">
+          <div class="profile-image"><img src="assets/instructors/nathan.svg" alt="Nathan"></div>
+          <h3>Nathan</h3>
+          <p>Specialist in form and consistency, helping shooters build better habits quickly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container section-title">
+        <span>Reviews</span>
+        <h2>Trusted by archers across the community</h2>
+        <p>See what students say about our range, coaching, and friendly atmosphere.</p>
+      </div>
+      <div class="review-grid container">
+        <article class="review-card">
+          <span class="stars">★★★★★</span>
+          <p>"The coaches were patient, the space felt safe, and I left feeling like I actually improved my aim."</p>
+          <div class="author">— Jamie R.</div>
+        </article>
+        <article class="review-card">
+          <span class="stars">★★★★★</span>
+          <p>"Great beginner program. Everything was explained clearly and the booking process made it easy to get started."</p>
+          <div class="author">— Sandra P.</div>
+        </article>
+        <article class="review-card">
+          <span class="stars">★★★★★</span>
+          <p>"Private lessons helped me fix my form fast. The instructors are real pros."</p>
+          <div class="author">— David L.</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <img src="assets/logo-alt-white.svg" alt="Logo" class="footer-logo">
+        <p>Build your archery practice with straight, focused coaching and welcoming range energy.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container"></div>
+  <div class="modal-overlay" id="auth-modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="modal-header">
+        <div class="modal-headline">
+          <h2 id="auth-modal-title">Login</h2>
+          <p id="auth-modal-subtitle" class="modal-subtitle">Sign in to your archery account</p>
+        </div>
+        <button class="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body">
+        <div id="auth-notice" class="modal-error" style="display:none;"></div>
+        <form id="login-form" action="actions/login.php" method="post">
+          <div class="input-icon-wrapper">
+            <label for="login-email">Email</label>
+            <div class="input-icon-row">
+              <i class="fas fa-envelope"></i>
+              <input id="login-email" name="email" type="email" required placeholder="Email address">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="login-password">Password</label>
+            <div class="input-icon-row">
+              <i class="fas fa-lock"></i>
+              <input id="login-password" name="password" type="password" required placeholder="Password">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label class="show-password-row">
+              <input type="checkbox" class="show-password-checkbox" data-targets="login-password"> Show password
+            </label>
+          </div>
+          <div class="modal-actions">
+            <button class="btn cta" type="submit">Login</button>
+          </div>
+          <p class="modal-note">New here? <button class="auth-link" type="button" id="switch-signup-link">Sign Up</button></p>
+        </form>
+        <form id="signup-form" action="actions/signup.php" method="post" style="display:none;">
+          <div class="input-icon-wrapper">
+            <label for="signup-name">Full Name</label>
+            <div class="input-icon-row">
+              <i class="fas fa-user"></i>
+              <input id="signup-name" name="name" type="text" required placeholder="Full name">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-email">Email</label>
+            <div class="input-icon-row">
+              <i class="fas fa-envelope"></i>
+              <input id="signup-email" name="email" type="email" required placeholder="Email address">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-password">Password</label>
+            <div class="input-icon-row">
+              <i class="fas fa-lock"></i>
+              <input id="signup-password" name="password" type="password" required placeholder="Choose a password">
+            </div>
+            <div class="password-strength"><span>Strength:</span><div class="strength-bar"><span></span></div></div>
+            <p class="field-hint">Use 8+ chars, one uppercase letter, one number and one special character.</p>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-confirm-password">Confirm Password</label>
+            <div class="input-icon-row">
+              <i class="fas fa-lock"></i>
+              <input id="signup-confirm-password" name="confirm_password" type="password" required placeholder="Repeat your password">
+              <span class="match-indicator" aria-hidden="true"></span>
+            </div>
+          <div class="input-icon-wrapper">
+            <label class="show-password-row">
+              <input type="checkbox" class="show-password-checkbox" data-targets="signup-password,signup-confirm-password"> Show password
+            </label>
+          </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-status">Archery Status</label>
+            <div class="input-icon-row">
+              <i class="fas fa-bullseye"></i>
+              <select id="signup-status" name="archery_status" required>
+                <option value="">Select your level</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Experienced">Experienced</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button class="btn cta" type="submit">Sign Up</button>
+          </div>
+          <p class="modal-note">Already have an account? <button class="auth-link" type="button" id="switch-login-link">Sign In</button></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const authModal = document.getElementById('auth-modal');
+    const authNotice = document.getElementById('auth-notice');
+    const toastContainer = document.getElementById('toast-container');
+    const loginForm = document.getElementById('login-form');
+    const signupForm = document.getElementById('signup-form');
+    const authTitle = document.getElementById('auth-modal-title');
+    const authSubtitle = document.getElementById('auth-modal-subtitle');
+    const closeModal = authModal.querySelector('.modal-close');
+    const openModalButtons = document.querySelectorAll('.open-modal');
+    const loginButton = document.querySelector('.nav-actions .open-modal[data-target="login"]');
+    const switchSignupLink = document.getElementById('switch-signup-link');
+    const switchLoginLink = document.getElementById('switch-login-link');
+    const showPasswordCheckboxes = document.querySelectorAll('.show-password-checkbox');
+    const signupPasswordInput = document.getElementById('signup-password');
+    const signupConfirmInput = document.getElementById('signup-confirm-password');
+    const signupStrengthBar = document.querySelector('.password-strength .strength-bar span');
+    const matchIndicator = document.querySelector('.match-indicator');
+
+    const authMessages = {
+      login: {
+        missing: 'Enter both email and password to continue.',
+        invalid_email: 'Please enter a valid email address.',
+        user_not_found: 'No account was found with that email.',
+        wrong_password: 'Password is incorrect. Please try again.',
+        login_required: 'Please log in before booking or continuing.',
+        server: 'A server error occurred. Please try again later.',
+      },
+      signup: {
+        missing: 'Complete all fields before signing up.',
+        invalid_email: 'Please enter a valid email address.',
+        password_mismatch: 'Passwords do not match.',
+        password_length: 'Password must be at least 8 characters.',
+        password_uppercase: 'Password must include at least one uppercase letter.',
+        password_number: 'Password must include at least one number.',
+        password_special: 'Password must include at least one special character.',
+        invalid_status: 'Please choose your archery status to continue.',
+        exists: 'An account already exists for that email.',
+        failed: 'Unable to create your account. Please try again.',
+        server: 'A server error occurred. Please try again later.',
+      },
+    };
+
+    function setNotice(message, isError = true) {
+      if (!message) {
+        authNotice.style.display = 'none';
+        authNotice.textContent = '';
+        authNotice.classList.remove('modal-success', 'modal-error');
+        return;
+      }
+      authNotice.style.display = 'block';
+      authNotice.textContent = message;
+      authNotice.classList.toggle('modal-error', isError);
+      authNotice.classList.toggle('modal-success', !isError);
+    }
+
+    function showModal(mode, notice = null, isError = true) {
+      authModal.classList.add('active');
+      if (mode === 'signup') {
+        loginForm.style.display = 'none';
+        signupForm.style.display = 'block';
+        authTitle.textContent = 'Join the Range';
+        authSubtitle.textContent = 'Create your archery account';
+      } else {
+        loginForm.style.display = 'block';
+        signupForm.style.display = 'none';
+        authTitle.textContent = 'Welcome Back';
+        authSubtitle.textContent = 'Sign in to your archery account';
+      }
+      setNotice(notice, isError);
+    }
+
+    function getQueryParams() {
+      return new URLSearchParams(window.location.search);
+    }
+
+    function clearAuthQuery() {
+      if (!window.history.replaceState) return;
+      const params = getQueryParams();
+      params.delete('auth');
+      params.delete('error');
+      params.delete('login');
+      params.delete('signup');
+      const newQuery = params.toString();
+      window.history.replaceState({}, '', window.location.pathname + (newQuery ? '?' + newQuery : ''));
+    }
+
+    function showToast(message, type = 'error') {
+      if (!toastContainer || !message) return;
+      const toast = document.createElement('div');
+      toast.className = `toast-message ${type}`;
+      toast.textContent = message;
+      toastContainer.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-8px)';
+      }, 4000);
+      setTimeout(() => toast.remove(), 4500);
+    }
+
+    function evaluatePasswordStrength(password) {
+      const checks = [
+        password.length >= 8,
+        /[A-Z]/.test(password),
+        /\d/.test(password),
+        /[^a-zA-Z\d]/.test(password),
+      ];
+      const count = checks.filter(Boolean).length;
+      if (!signupStrengthBar) return;
+      const width = count === 0 ? 0 : count === 1 ? 25 : count === 2 ? 50 : count === 3 ? 75 : 100;
+      const color = count <= 2 ? '#de4e33' : count === 3 ? '#e6b422' : '#228B22';
+      signupStrengthBar.style.width = `${width}%`;
+      signupStrengthBar.style.backgroundColor = color;
+    }
+
+    function checkPasswordMatch() {
+      if (!signupPasswordInput || !signupConfirmInput || !matchIndicator) return;
+      const a = signupPasswordInput.value;
+      const b = signupConfirmInput.value;
+      if (!b) {
+        matchIndicator.textContent = '';
+        signupConfirmInput.style.borderColor = '';
+        return;
+      }
+      if (a === b) {
+        matchIndicator.textContent = '✓';
+        matchIndicator.style.color = 'var(--green)';
+        signupConfirmInput.style.borderColor = 'var(--green)';
+      } else {
+        matchIndicator.textContent = '✕';
+        matchIndicator.style.color = '#de4e33';
+        signupConfirmInput.style.borderColor = '#de4e33';
+      }
+    }
+
+    if (signupPasswordInput) {
+      signupPasswordInput.addEventListener('input', () => {
+        evaluatePasswordStrength(signupPasswordInput.value);
+        checkPasswordMatch();
+      });
+      evaluatePasswordStrength(signupPasswordInput.value);
+    }
+    if (signupConfirmInput) {
+      signupConfirmInput.addEventListener('input', checkPasswordMatch);
+    }
+
+    function getCookie(name) {
+      const value = `; ${document.cookie}`;
+      const parts = value.split(`; ${name}=`);
+      return parts.length === 2 ? parts.pop().split(';').shift() : null;
+    }
+
+    function applyUserInitials() {
+      if (!loginButton) return;
+      const initials = getCookie('user_initials');
+      if (initials) {
+        loginButton.textContent = initials;
+        loginButton.classList.add('user-badge');
+        loginButton.classList.remove('open-modal');
+        loginButton.removeAttribute('data-target');
+        loginButton.setAttribute('aria-label', 'User initials');
+      }
+    }
+
+    function attachUserMenu() {
+      if (!loginButton) return;
+      const initials = getCookie('user_initials');
+      if (!initials) return;
+      const userMenuPanel = document.createElement('div');
+      userMenuPanel.className = 'user-menu-panel';
+      userMenuPanel.innerHTML = '<button type="button" class="user-menu-item" id="logout-button">Logout</button>';
+      loginButton.parentNode?.appendChild(userMenuPanel);
+      loginButton.setAttribute('aria-haspopup', 'true');
+      loginButton.setAttribute('aria-expanded', 'false');
+      loginButton.addEventListener('click', (event) => {
+        if (!loginButton.classList.contains('user-badge')) return;
+        event.stopPropagation();
+        const isOpen = userMenuPanel.classList.toggle('active');
+        loginButton.setAttribute('aria-expanded', String(isOpen));
+      });
+      userMenuPanel.addEventListener('click', (event) => event.stopPropagation());
+      document.addEventListener('click', () => {
+        if (!userMenuPanel.classList.contains('active')) return;
+        userMenuPanel.classList.remove('active');
+        loginButton.setAttribute('aria-expanded', 'false');
+      });
+      const logoutButton = userMenuPanel.querySelector('#logout-button');
+      if (logoutButton) {
+        logoutButton.addEventListener('click', () => {
+          window.location.href = 'actions/logout.php';
+        });
+      }
+    }
+
+    function applyQueryState() {
+      const params = getQueryParams();
+      const authMode = params.get('auth');
+      const errorCode = params.get('error');
+      const loginSuccess = params.get('login');
+      const signupSuccess = params.get('signup');
+      if (authMode) {
+        let message = null;
+        if (errorCode && authMessages[authMode]) {
+          message = authMessages[authMode][errorCode] || 'Please try again.';
+        }
+        showModal(authMode, message, Boolean(message));
+        if (message) showToast(message, 'error');
+      }
+      if (loginSuccess === 'success') {
+        showToast('You are now logged in.', 'success');
+      }
+      if (signupSuccess === 'success') {
+        showToast('Your account was created successfully.', 'success');
+      }
+      clearAuthQuery();
+    }
+
+    openModalButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        if (button === loginButton && loginButton.classList.contains('user-badge')) return;
+        showModal(button.dataset.target);
+      });
+    });
+
+    closeModal.addEventListener('click', () => authModal.classList.remove('active'));
+    authModal.addEventListener('click', event => {
+      if (event.target === authModal) authModal.classList.remove('active');
+    });
+    if (switchSignupLink) {
+      switchSignupLink.addEventListener('click', () => showModal('signup'));
+    }
+    if (switchLoginLink) {
+      switchLoginLink.addEventListener('click', () => showModal('login'));
+    }
+
+    showPasswordCheckboxes.forEach(cb => {
+      cb.addEventListener('change', () => {
+        const targets = (cb.dataset.targets || cb.dataset.target || '').split(',').map(s => s.trim()).filter(Boolean);
+        targets.forEach(id => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          el.type = cb.checked ? 'text' : 'password';
+        });
+      });
+    });
+
+    function rotateHeroSlides() {
+      const heroSlides = document.querySelectorAll('.hero-carousel .carousel-slide');
+      if (!heroSlides.length) return;
+      let currentSlide = 0;
+      heroSlides.forEach((slide, index) => slide.classList.toggle('active', index === currentSlide));
+      setInterval(() => {
+        currentSlide = (currentSlide + 1) % heroSlides.length;
+        heroSlides.forEach((slide, index) => slide.classList.toggle('active', index === currentSlide));
+      }, 6000);
+    }
+
+    applyUserInitials();
+    attachUserMenu();
+    applyQueryState();
+    rotateHeroSlides();
+  </script>
+</body>
+</html>

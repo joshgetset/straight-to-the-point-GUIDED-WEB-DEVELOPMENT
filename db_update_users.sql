@@ -1,0 +1,12 @@
+USE `staright_to_the_point_db`;
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(200) NOT NULL,
+  email VARCHAR(200) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  archery_status VARCHAR(50) NOT NULL DEFAULT 'Beginner',
+  created_at DATETIME NOT NULL
+);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS archery_status VARCHAR(50) NOT NULL DEFAULT 'Beginner';
+ALTER TABLE bookings ADD COLUMN IF NOT EXISTS user_id INT NULL AFTER id;
+ALTER TABLE bookings ADD CONSTRAINT fk_bookings_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL;

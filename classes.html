@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Classes — Straight To The Point</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Straight To The Point logo"><span class="logo-text">Straight to the Point</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="classes.html" class="active">Classes</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <div class="nav-actions">
+          <button id="login-button" class="btn-web open-modal" data-target="login">Login</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="page-shell">
+    <section class="page-hero page-hero-sm page-hero-classes">
+      <div class="hero-carousel" aria-hidden="true">
+        <img class="carousel-slide active" src="assets/images/homepag_image/1.svg" alt="">
+        <img class="carousel-slide" src="assets/images/homepag_image/2.svg" alt="">
+        <img class="carousel-slide" src="assets/images/homepag_image/3.svg" alt="">
+        <img class="carousel-slide" src="assets/images/homepag_image/4.svg" alt="">
+      </div>
+      <div class="container hero-copy-container">
+        <div class="hero-copy">
+          <span class="eyebrow">Classes</span>
+          <h1>Archery training for every level</h1>
+          <p>Pick your session, sharpen your form, and book your spot through our secure member experience.</p>
+        </div>
+      </div>
+      <div class="carousel-dots" aria-label="Classes hero carousel navigation"></div>
+    </section>
+    <section class="section">
+      <div class="container section-title">
+        <span>Your Classes</span>
+        <h2>My Class</h2>
+        <p>Quick access to your upcoming sessions and bookings.</p>
+      </div>
+      <div class="container">
+        <div class="my-classes-panel" id="my-classes-panel">
+          <div class="my-classes-header">
+            <div>
+              <div class="eyebrow">Your Schedule</div>
+              <h2>My Classes Enrolled</h2>
+              <p>Track incoming sessions, completed classes, and cancellations in one place.</p>
+            </div>
+            <div class="my-classes-stats">0 upcoming · 0 completed</div>
+          </div>
+          <div class="my-classes-tabs">
+            <button class="tab active" type="button">Incoming</button>
+            <button class="tab" type="button">Completed</button>
+            <button class="tab" type="button">Cancelled</button>
+          </div>
+          <div id="my-classes-list" class="my-classes-list" style="display:none"></div>
+          <div class="my-classes-empty">No upcoming classes yet.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container section-title">
+        <span>Offerings</span>
+        <h2>Choose the right class for your next session</h2>
+        <p>From beginner lessons to private coaching, our programs are designed to help you improve quickly and safely.</p>
+      </div>
+      <div class="section-cards container">
+        <article class="card">
+          <img class="card-img-top" src="assets/images/classes_image_instructors_image/ba_1.svg" alt="Beginner Lessons">
+          <div class="card-body">
+            <span class="badge">Beginner</span>
+            <h3>Beginner Lessons</h3>
+            <div class="instructor">Instructor: Coach Riley</div>
+            <p class="card-desc">Learn proper stance, release, and aiming with patient coaching.</p>
+            <div class="best-for">
+              <h4>Best for</h4>
+              <ul>
+                <li>Safety-first coaching for a confident first session</li>
+                <li>Fast progress through hands-on feedback and posture drills</li>
+                <li>Perfect for brand-new archers and returners alike</li>
+              </ul>
+            </div>
+            <div class="price-line">₱1,200 / session · 90 min
+              <a href="#" class="view-class view-link" data-class="Beginner Group">View Class →</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img-top" src="assets/images/classes_image_instructors_image/at_1.svg" alt="Advanced Training">
+          <div class="card-body">
+            <span class="badge">Advanced</span>
+            <h3>Advanced Training</h3>
+            <div class="instructor">Instructor: Coach Alex</div>
+            <p class="card-desc">Sharpen speed, power, and precision with pro-level drills.</p>
+            <div class="best-for">
+              <h4>Best for</h4>
+              <ul>
+                <li>Precision drills and form review for sharper accuracy</li>
+                <li>Mental-game coaching to help you perform under pressure</li>
+                <li>Ideal for archers preparing for tournaments or personal bests</li>
+              </ul>
+            </div>
+            <div class="price-line">₱2,800 / session
+              <a href="#" class="view-class view-link" data-class="Intermediate">View Class →</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img-top" src="assets/images/classes_image_instructors_image/ge_1.svg" alt="Private Lesson">
+          <div class="card-body">
+            <span class="badge">Events</span>
+            <h3>Private Lesson</h3>
+            <div class="instructor">Instructor: Range Staff Support</div>
+            <p class="card-desc">One-on-one coaching that adapts to your goals, pace, and comfort level.</p>
+            <div class="best-for">
+              <h4>Best for</h4>
+              <ul>
+                <li>Flexible lesson plans tailored to your pace</li>
+                <li>On-site equipment checks so you can focus on your shot</li>
+                <li>Perfect for solo shooters who want full attention from an instructor</li>
+              </ul>
+            </div>
+            <div class="price-line">₱900 / hour
+              <a href="#" class="view-class view-link" data-class="Private Lesson">View Class →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section booking-section">
+      <div class="container">
+        <div class="booking-panel">
+          <h2>Book a lesson</h2>
+          <p>Please log in or sign up to confirm your booking. Existing members can proceed by entering their details below.</p>
+          <div id="booking-notice" class="booking-notice" aria-live="polite"></div>
+          <form action="actions/booking.php" method="post">
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+            <div class="form-row">
+              <label for="date">Preferred date</label>
+              <input id="date" name="date" type="date" required>
+            </div>
+            <div class="form-row">
+              <label for="class">Class</label>
+              <select id="class" name="class">
+                <option>Beginner Group</option>
+                <option>Intermediate</option>
+                <option>Private Lesson</option>
+              </select>
+            </div>
+            <div class="form-row form-actions">
+              <button class="btn cta" type="submit">Book Now</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer simple-footer">
+    <div class="container footer-inner">
+      <p>© Straight To The Point</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container"></div>
+  <div class="modal-overlay" id="auth-modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="modal-header">
+        <div class="modal-headline">
+          <h2 id="auth-modal-title">Login</h2>
+          <p id="auth-modal-subtitle" class="modal-subtitle">Sign in to your archery account</p>
+        </div>
+        <button class="modal-close" type="button" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body">
+        <div id="auth-notice" class="modal-error" style="display:none;"></div>
+        <form id="login-form" action="actions/login.php" method="post">
+          <div class="input-icon-wrapper">
+            <label for="login-email">Email</label>
+            <div class="input-icon-row">
+              <i class="fas fa-envelope"></i>
+              <input id="login-email" name="email" type="email" required placeholder="Email address">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="login-password">Password</label>
+            <div class="input-icon-row">
+              <i class="fas fa-lock"></i>
+              <input id="login-password" name="password" type="password" required placeholder="Password">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label class="show-password-row">
+              <input type="checkbox" class="show-password-checkbox" data-targets="login-password"> Show password
+            </label>
+          </div>
+          <div class="modal-actions">
+            <button class="btn cta" type="submit">Login</button>
+          </div>
+          <p class="modal-note">New here? <button class="auth-link" type="button" id="switch-signup-link">Sign Up</button></p>
+        </form>
+        <form id="signup-form" action="actions/signup.php" method="post" style="display:none;">
+          <div class="input-icon-wrapper">
+            <label for="signup-name">Full Name</label>
+            <div class="input-icon-row">
+              <i class="fas fa-user"></i>
+              <input id="signup-name" name="name" type="text" required placeholder="Full name">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-email">Email</label>
+            <div class="input-icon-row">
+              <i class="fas fa-envelope"></i>
+              <input id="signup-email" name="email" type="email" required placeholder="Email address">
+            </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-password">Password</label>
+            <div class="input-icon-row">
+              <i class="fas fa-lock"></i>
+              <input id="signup-password" name="password" type="password" required placeholder="Choose a password">
+            </div>
+            <div class="password-strength"><span>Strength:</span><div class="strength-bar"><span></span></div></div>
+            <p class="field-hint">Use 8+ chars, one uppercase letter, one number and one special character.</p>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-confirm-password">Confirm Password</label>
+            <div class="input-icon-row">
+              <i class="fas fa-lock"></i>
+              <input id="signup-confirm-password" name="confirm_password" type="password" required placeholder="Repeat your password">
+              <span class="match-indicator" aria-hidden="true"></span>
+            </div>
+          <div class="input-icon-wrapper">
+            <label class="show-password-row">
+              <input type="checkbox" class="show-password-checkbox" data-targets="signup-password,signup-confirm-password"> Show password
+            </label>
+          </div>
+          </div>
+          <div class="input-icon-wrapper">
+            <label for="signup-status">Archery Status</label>
+            <div class="input-icon-row">
+              <i class="fas fa-bullseye"></i>
+              <select id="signup-status" name="archery_status" required>
+                <option value="">Select your level</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Experienced">Experienced</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button class="btn cta" type="submit">Sign Up</button>
+          </div>
+          <p class="modal-note">Already have an account? <button class="auth-link" type="button" id="switch-login-link">Sign In</button></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+      <!-- Class detail modal -->
+      <div class="modal-overlay" id="class-modal" aria-hidden="true">
+        <div class="modal class-detail-modal" role="dialog" aria-modal="true" aria-labelledby="class-modal-title">
+          <div class="class-detail-header">
+            <div class="class-detail-carousel" aria-hidden="true">
+              <img class="class-detail-slide active" src="assets/images/homepag_image/1.svg" alt="">
+              <img class="class-detail-slide" src="assets/images/homepag_image/2.svg" alt="">
+              <img class="class-detail-slide" src="assets/images/homepag_image/3.svg" alt="">
+              <img class="class-detail-slide" src="assets/images/homepag_image/4.svg" alt="">
+            </div>
+            <div class="class-detail-overlay"></div>
+            <button class="modal-close class-detail-close" id="class-modal-close" type="button" aria-label="Close class modal">×</button>
+            <div class="class-detail-headline">
+              <span class="eyebrow class-modal-eyebrow">Class Details</span>
+              <h2 id="class-modal-title">Class Title</h2>
+              <p id="class-modal-subtitle" class="modal-subtitle">Short description</p>
+            </div>
+            <div class="carousel-dots class-detail-dots" aria-label="Class detail carousel navigation"></div>
+          </div>
+          <div class="modal-body class-detail-body">
+            <div class="class-modal-info-grid">
+              <div class="class-modal-info-item"><strong>Level</strong><span id="class-modal-level">Beginner</span></div>
+              <div class="class-modal-info-item"><strong>Price</strong><span id="class-modal-price">₱0</span></div>
+              <div class="class-modal-info-item"><strong>Date</strong><span id="class-modal-date">TBA</span></div>
+              <div class="class-modal-info-item"><strong>Instructor</strong><span id="class-modal-instructor">TBA</span></div>
+            </div>
+            <div class="class-modal-features">
+              <h3>Why this class</h3>
+              <ul class="class-bullets" id="class-modal-benefits"></ul>
+            </div>
+            <p id="class-modal-desc" class="class-modal-description">Full description of the class</p>
+            <div class="modal-actions class-detail-actions">
+              <button class="btn cta" id="class-modal-book" type="button">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+    const authModal = document.getElementById('auth-modal');
+    const authNotice = document.getElementById('auth-notice');
+    const toastContainer = document.getElementById('toast-container');
+    const loginForm = document.getElementById('login-form');
+    const signupForm = document.getElementById('signup-form');
+    const authTitle = document.getElementById('auth-modal-title');
+    const authSubtitle = document.getElementById('auth-modal-subtitle');
+    const closeModal = authModal.querySelector('.modal-close');
+    const openModalButtons = document.querySelectorAll('.open-modal');
+    const loginButton = document.querySelector('.nav-actions .open-modal[data-target="login"]');
+    const switchSignupLink = document.getElementById('switch-signup-link');
+    const switchLoginLink = document.getElementById('switch-login-link');
+    const showPasswordCheckboxes = document.querySelectorAll('.show-password-checkbox');
+    const signupPasswordInput = document.getElementById('signup-password');
+    const signupConfirmInput = document.getElementById('signup-confirm-password');
+    const signupStrengthBar = document.querySelector('.password-strength .strength-bar span');
+    const matchIndicator = document.querySelector('.match-indicator');
+
+    const authMessages = {
+      login: {
+        missing: 'Enter both email and password to continue.',
+        invalid_email: 'Please enter a valid email address.',
+        user_not_found: 'No account was found with that email.',
+        wrong_password: 'Password is incorrect. Please try again.',
+        login_required: 'Please log in before booking or continuing.',
+        server: 'A server error occurred. Please try again later.',
+      },
+      signup: {
+        missing: 'Complete all fields before signing up.',
+        invalid_email: 'Please enter a valid email address.',
+        password_mismatch: 'Passwords do not match.',
+        password_length: 'Password must be at least 8 characters.',
+        password_uppercase: 'Password must include at least one uppercase letter.',
+        password_number: 'Password must include at least one number.',
+        password_special: 'Password must include at least one special character.',
+        invalid_status: 'Please choose your archery status to continue.',
+        exists: 'An account already exists for that email.',
+        failed: 'Unable to create your account. Please try again.',
+        server: 'A server error occurred. Please try again later.',
+      },
+    };
+
+    function setNotice(message, isError = true) {
+      if (!message) {
+        authNotice.style.display = 'none';
+        authNotice.textContent = '';
+        authNotice.classList.remove('modal-success', 'modal-error');
+        return;
+      }
+      authNotice.style.display = 'block';
+      authNotice.textContent = message;
+      authNotice.classList.toggle('modal-error', isError);
+      authNotice.classList.toggle('modal-success', !isError);
+    }
+
+    function showModal(mode, notice = null, isError = true) {
+      authModal.classList.add('active');
+      if (mode === 'signup') {
+        loginForm.style.display = 'none';
+        signupForm.style.display = 'block';
+        authTitle.textContent = 'Join the Range';
+        authSubtitle.textContent = 'Create your archery account';
+      } else {
+        loginForm.style.display = 'block';
+        signupForm.style.display = 'none';
+        authTitle.textContent = 'Welcome Back';
+        authSubtitle.textContent = 'Sign in to your archery account';
+      }
+      setNotice(notice, isError);
+    }
+
+    function getQueryParams() {
+      return new URLSearchParams(window.location.search);
+    }
+
+    function clearAuthQuery() {
+      if (!window.history.replaceState) return;
+      const params = getQueryParams();
+      params.delete('auth');
+      params.delete('error');
+      params.delete('login');
+      params.delete('signup');
+      params.delete('success');
+      const newQuery = params.toString();
+      window.history.replaceState({}, '', window.location.pathname + (newQuery ? '?' + newQuery : ''));
+    }
+
+    function showToast(message, type = 'error') {
+      if (!toastContainer || !message) return;
+      const toast = document.createElement('div');
+      toast.className = `toast-message ${type}`;
+      toast.textContent = message;
+      toastContainer.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-8px)';
+      }, 4000);
+      setTimeout(() => toast.remove(), 4500);
+    }
+
+    function evaluatePasswordStrength(password) {
+      const checks = [
+        password.length >= 8,
+        /[A-Z]/.test(password),
+        /\d/.test(password),
+        /[^a-zA-Z\d]/.test(password),
+      ];
+      const count = checks.filter(Boolean).length;
+      if (!signupStrengthBar) return;
+      const width = count === 0 ? 0 : count === 1 ? 25 : count === 2 ? 50 : count === 3 ? 75 : 100;
+      const color = count <= 2 ? '#de4e33' : count === 3 ? '#e6b422' : '#228B22';
+      signupStrengthBar.style.width = `${width}%`;
+      signupStrengthBar.style.backgroundColor = color;
+    }
+
+    function checkPasswordMatch() {
+      if (!signupPasswordInput || !signupConfirmInput || !matchIndicator) return;
+      const a = signupPasswordInput.value;
+      const b = signupConfirmInput.value;
+      if (!b) {
+        matchIndicator.textContent = '';
+        signupConfirmInput.style.borderColor = '';
+        return;
+      }
+      if (a === b) {
+        matchIndicator.textContent = '✓';
+        matchIndicator.style.color = 'var(--green)';
+        signupConfirmInput.style.borderColor = 'var(--green)';
+      } else {
+        matchIndicator.textContent = '✕';
+        matchIndicator.style.color = '#de4e33';
+        signupConfirmInput.style.borderColor = '#de4e33';
+      }
+    }
+
+    if (signupPasswordInput) {
+      signupPasswordInput.addEventListener('input', () => {
+        evaluatePasswordStrength(signupPasswordInput.value);
+        checkPasswordMatch();
+      });
+      evaluatePasswordStrength(signupPasswordInput.value);
+    }
+    if (signupConfirmInput) {
+      signupConfirmInput.addEventListener('input', checkPasswordMatch);
+    }
+
+    function getCookie(name) {
+      const value = `; ${document.cookie}`;
+      const parts = value.split(`; ${name}=`);
+      return parts.length === 2 ? parts.pop().split(';').shift() : null;
+    }
+
+    function applyUserInitials() {
+      if (!loginButton) return;
+      const initials = getCookie('user_initials');
+      if (initials) {
+        loginButton.textContent = initials;
+        loginButton.classList.add('user-badge');
+        loginButton.classList.remove('open-modal');
+        loginButton.removeAttribute('data-target');
+        loginButton.setAttribute('aria-label', 'User initials');
+      }
+    }
+
+    function attachUserMenu() {
+      if (!loginButton) return;
+      const initials = getCookie('user_initials');
+      if (!initials) return;
+
+      const userMenuPanel = document.createElement('div');
+      userMenuPanel.className = 'user-menu-panel';
+      userMenuPanel.innerHTML = '<button type="button" class="user-menu-item" id="logout-button">Logout</button>';
+      loginButton.parentNode?.appendChild(userMenuPanel);
+
+      loginButton.setAttribute('aria-haspopup', 'true');
+      loginButton.setAttribute('aria-expanded', 'false');
+
+      loginButton.addEventListener('click', (event) => {
+        if (!loginButton.classList.contains('user-badge')) return;
+        event.stopPropagation();
+        const isOpen = userMenuPanel.classList.toggle('active');
+        loginButton.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      userMenuPanel.addEventListener('click', (event) => event.stopPropagation());
+      document.addEventListener('click', () => {
+        if (!userMenuPanel.classList.contains('active')) return;
+        userMenuPanel.classList.remove('active');
+        loginButton.setAttribute('aria-expanded', 'false');
+      });
+
+      const logoutButton = userMenuPanel.querySelector('#logout-button');
+      if (logoutButton) {
+        logoutButton.addEventListener('click', () => {
+          window.location.href = 'actions/logout.php';
+        });
+      }
+    }
+
+    function applyQueryState() {
+      const params = getQueryParams();
+      const authMode = params.get('auth');
+      const errorCode = params.get('error');
+      const loginSuccess = params.get('login');
+      const signupSuccess = params.get('signup');
+      if (authMode) {
+        const message = errorCode && authMessages[authMode] ? authMessages[authMode][errorCode] || 'Please try again.' : null;
+        showModal(authMode, message, Boolean(message));
+        if (message) showToast(message, 'error');
+      }
+      if (loginSuccess === 'success') {
+        showToast('You are now logged in.', 'success');
+      }
+      if (signupSuccess === 'success') {
+        showToast('Your account was created successfully.', 'success');
+      }
+      if (params.get('success') === '1') {
+        const message = 'Booking confirmed. It now appears in My Classes.';
+        showToast(message, 'success');
+        showBookingNotice(message, 'success');
+      }
+      if (params.get('success') === '0') {
+        let error = params.get('error');
+        let message = 'Booking failed. Please try again.';
+        if (error === 'missing_fields') message = 'Please complete all required booking fields.';
+        else if (error === 'prepare_failed') message = 'Booking could not start. Please refresh and try again.';
+        else if (error === 'execute_failed') message = 'Booking failed while saving. Please try again later.';
+        showToast(message, 'error');
+        showBookingNotice(message, 'error');
+      }
+      params.delete('success');
+      params.delete('error');
+      clearAuthQuery();
+    }
+
+    openModalButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        if (button === loginButton && loginButton.classList.contains('user-badge')) return;
+        showModal(button.dataset.target);
+      });
+    });
+
+    closeModal.addEventListener('click', () => authModal.classList.remove('active'));
+    authModal.addEventListener('click', event => {
+      if (event.target === authModal) authModal.classList.remove('active');
+    });
+    if (switchSignupLink) {
+      switchSignupLink.addEventListener('click', () => showModal('signup'));
+    }
+    if (switchLoginLink) {
+      switchLoginLink.addEventListener('click', () => showModal('login'));
+    }
+
+    showPasswordCheckboxes.forEach(cb => {
+      cb.addEventListener('change', () => {
+        const targets = (cb.dataset.targets || cb.dataset.target || '').split(',').map(s => s.trim()).filter(Boolean);
+        targets.forEach(id => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          el.type = cb.checked ? 'text' : 'password';
+        });
+      });
+    });
+
+    const bookingPanel = document.querySelector('.booking-panel');
+    const bookingClassSelect = document.getElementById('class');
+    const bookingForm = document.querySelector('.booking-panel form');
+    const bookingNotice = document.getElementById('booking-notice');
+
+    function showBookingNotice(message, type = 'success') {
+      if (!bookingNotice) return;
+      bookingNotice.textContent = message;
+      bookingNotice.className = `booking-notice booking-notice--${type}`;
+    }
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', (event) => {
+        const initials = getCookie('user_initials');
+        if (!initials) {
+          event.preventDefault();
+          showModal('signup');
+        }
+      });
+    }
+
+    function showAuthToastIfNeeded() {
+      const params = getQueryParams();
+      if (params.get('success') === '1') {
+        const message = 'Booking confirmed. It now appears in My Classes.';
+        showToast(message, 'success');
+        showBookingNotice(message, 'success');
+      }
+      if (params.get('success') === '0') {
+        const message = 'Booking failed. Please try again.';
+        showToast(message, 'error');
+        showBookingNotice(message, 'error');
+      }
+    }
+
+    // Class details data (hard-coded display-only)
+      const classesData = {
+        'Beginner Group': {
+          title: 'Beginner Lessons',
+          subtitle: 'Learn the essentials and build confidence on the range.',
+          price: '₱1,200 / session · 90 min',
+          instructor: 'Coach Riley',
+          carouselPrefix: 'ba',
+          benefits: [
+            'Safety-first coaching for a confident first session',
+            'Fast progress through hands-on feedback and posture drills',
+            'Perfect for brand-new archers and returners alike'
+          ],
+          desc: 'Step onto the range with expert instructors and premium equipment. This session covers safety, stance, nocking, drawing, anchoring, aiming, and release—with hands-on corrections after every end.'
+        },
+        'Intermediate': {
+          title: 'Advanced Training',
+          subtitle: 'Sharpen speed, power, and precision with pro-level drills.',
+          price: '₱2,800 / session · 90 min',
+          instructor: 'Coach Alex',
+          carouselPrefix: 'at',
+          benefits: [
+            'Precision drills and form review for sharper accuracy',
+            'Mental-game coaching to help you perform under pressure',
+            'Ideal for archers preparing for tournaments or personal bests'
+          ],
+          desc: 'Focused sessions that build on fundamentals to increase consistency, power, and scoring potential.'
+        },
+        'Private Lesson': {
+          title: 'Private Lesson',
+          subtitle: 'One-on-one coaching tailored to your goals.',
+          price: '₱900 / hour',
+          instructor: 'Range Staff Support',
+          carouselPrefix: 'ge',
+          benefits: [
+            'Flexible lesson plans tailored to your pace',
+            'On-site equipment checks so you can focus on your shot',
+            'Perfect for solo shooters who want full attention from an instructor'
+          ],
+          desc: 'Personalized coaching to accelerate progress with focused technique work and tailored drills.'
+        }
+      };
+
+      // Modal elements
+      const classModal = document.getElementById('class-modal');
+      const classModalTitle = document.getElementById('class-modal-title');
+      const classModalSubtitle = document.getElementById('class-modal-subtitle');
+      const classModalPrice = document.getElementById('class-modal-price');
+      const classModalLevel = document.getElementById('class-modal-level');
+      const classModalDate = document.getElementById('class-modal-date');
+      const classModalInstructor = document.getElementById('class-modal-instructor');
+      const classModalBenefits = document.getElementById('class-modal-benefits');
+      const classModalDesc = document.getElementById('class-modal-desc');
+      const classModalBook = document.getElementById('class-modal-book');
+      const classModalClose = document.getElementById('class-modal-close');
+      const classModalEyebrow = document.querySelector('.class-modal-eyebrow');
+      const classModalOverlayClose = classModal.querySelector('.modal-close');
+      const classModalCarouselRoot = document.querySelector('.class-detail-carousel');
+      const classModalDotsRoot = document.querySelector('#class-modal .class-detail-dots');
+      const classModalSlides = classModalCarouselRoot ? Array.from(classModalCarouselRoot.querySelectorAll('.class-detail-slide')) : [];
+      const classModalDots = [];
+      let classModalCarouselIndex = 0;
+      let classModalInterval = null;
+      let currentBooking = null;
+
+      function updateClassModalCarousel(index) {
+        if (!classModalSlides.length) return;
+        classModalCarouselIndex = index;
+        classModalSlides.forEach((slide, idx) => slide.classList.toggle('active', idx === index));
+        classModalDots.forEach((dot, idx) => dot.classList.toggle('active', idx === index));
+      }
+
+      if (classModalDotsRoot && classModalSlides.length) {
+        classModalDotsRoot.innerHTML = '';
+        classModalSlides.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'carousel-dot';
+          dot.setAttribute('aria-label', `Slide ${idx + 1}`);
+          dot.addEventListener('click', () => {
+            updateClassModalCarousel(idx);
+          });
+          if (idx === 0) dot.classList.add('active');
+          classModalDotsRoot.appendChild(dot);
+          classModalDots.push(dot);
+        });
+      }
+
+      function refreshClassModalSlides(prefix) {
+        classModalSlides.forEach((slide, idx) => {
+          slide.src = `assets/images/classes_image_instructors_image/${prefix}_${idx + 1}.svg`;
+          slide.classList.toggle('active', idx === 0);
+        });
+        classModalCarouselIndex = 0;
+        updateClassModalCarousel(0);
+        if (classModalInterval) clearInterval(classModalInterval);
+        classModalInterval = setInterval(() => {
+          updateClassModalCarousel((classModalCarouselIndex + 1) % classModalSlides.length);
+        }, 5000);
+      }
+
+      let currentClassKey = null;
+      function showClassModal(key){
+        const info = classesData[key] || null;
+        if (!info) return;
+        currentBooking = null;
+        currentClassKey = key;
+        classModalEyebrow.textContent = 'Class Details';
+        classModalTitle.textContent = info.title;
+        classModalSubtitle.textContent = info.subtitle || '';
+        classModalPrice.textContent = info.price || '';
+        classModalLevel.textContent = info.level || 'All levels';
+        classModalDate.textContent = 'Select your preferred date';
+        classModalInstructor.textContent = info.instructor || '';
+        classModalBenefits.innerHTML = '';
+        (info.benefits || []).forEach(b => {
+          const li = document.createElement('li'); li.textContent = b; classModalBenefits.appendChild(li);
+        });
+        classModalDesc.textContent = info.desc || '';
+        classModalBook.style.display = 'inline-flex';
+        classModalBook.textContent = 'Book Now';
+        refreshClassModalSlides(info.carouselPrefix);
+        classModal.setAttribute('aria-hidden','false');
+        classModal.classList.add('active');
+      }
+
+      function showBookingModal(booking){
+        const classInfo = classesData[booking['class']] || null;
+        currentBooking = booking;
+        classModalEyebrow.textContent = 'Booking Details';
+        classModalTitle.textContent = classInfo?.title || booking['class'];
+        const dateText = booking.preferred_date ? new Date(booking.preferred_date).toLocaleDateString() : 'TBA';
+        classModalSubtitle.textContent = `Booked for ${dateText}`;
+        classModalPrice.textContent = classInfo?.price || '';
+        classModalLevel.textContent = classInfo?.level || 'All levels';
+        classModalDate.textContent = dateText;
+        classModalInstructor.textContent = classInfo?.instructor || 'TBA';
+        classModalBenefits.innerHTML = '';
+        if (classInfo && classInfo.benefits) {
+          classInfo.benefits.forEach(b => {
+            const li = document.createElement('li'); li.textContent = b; classModalBenefits.appendChild(li);
+          });
+        } else {
+          const li = document.createElement('li'); li.textContent = 'Your booking is confirmed for this session.'; classModalBenefits.appendChild(li);
+        }
+        classModalDesc.textContent = `This booking is scheduled for ${dateText}. You can cancel upcoming sessions from the My Classes panel.`;
+        classModalBook.style.display = 'none';
+        if (classInfo) refreshClassModalSlides(classInfo.carouselPrefix);
+        classModal.setAttribute('aria-hidden','false');
+        classModal.classList.add('active');
+      }
+
+      function closeClassModal(){
+        classModal.setAttribute('aria-hidden','true');
+        classModal.classList.remove('active');
+      }
+
+      // Wire view buttons
+      document.querySelectorAll('.view-class').forEach(b => b.addEventListener('click', (e) => {
+        e.preventDefault();
+        const key = b.dataset.class;
+        showClassModal(key);
+      }));
+
+      classModalClose && classModalClose.addEventListener('click', closeClassModal);
+      classModal && classModal.addEventListener('click', (event) => {
+        if (event.target === classModal) closeClassModal();
+      });
+
+      // Book button: if not logged in -> open signup modal; if logged in -> scroll to booking and preselect
+      classModalBook && classModalBook.addEventListener('click', () => {
+        const initials = getCookie('user_initials');
+        if (!initials) {
+          closeClassModal();
+          showModal('signup');
+          return;
+        }
+        closeClassModal();
+        if (bookingPanel) bookingPanel.scrollIntoView({behavior: 'smooth', block: 'center'});
+        if (bookingClassSelect && currentClassKey) {
+          for (const opt of bookingClassSelect.options) {
+            if (opt.textContent.trim().toLowerCase() === currentClassKey.trim().toLowerCase()) {
+              bookingClassSelect.value = opt.value;
+              break;
+            }
+          }
+        }
+      });
+
+    function cancelBooking(bookingId) {
+      if (!bookingId) return;
+      if (!confirm('Cancel this booking?')) return;
+      fetch('actions/cancel_booking.php', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+        body: `id=${encodeURIComponent(bookingId)}`
+      })
+      .then(res => res.json())
+      .then(data => {
+        if (data && data.success) {
+          showToast('Booking cancelled successfully.', 'success');
+          loadMyClasses();
+          return;
+        }
+        showToast(data?.error || 'Unable to cancel booking.', 'error');
+      })
+      .catch(() => {
+        showToast('Unable to cancel booking.', 'error');
+      });
+    }
+
+    function initCarousel(rootSelector, dotsSelector, interval = 6000) {
+      const root = document.querySelector(rootSelector);
+      const dotsRoot = document.querySelector(dotsSelector);
+      if (!root) return;
+      const slides = Array.from(root.querySelectorAll('.carousel-slide'));
+      if (!slides.length) return;
+      const dots = [];
+      let current = 0;
+      function update(index) {
+        current = index;
+        slides.forEach((slide, idx) => slide.classList.toggle('active', idx === index));
+        dots.forEach((dot, idx) => dot.classList.toggle('active', idx === index));
+      }
+      if (dotsRoot) {
+        dotsRoot.innerHTML = '';
+        slides.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'carousel-dot';
+          dot.setAttribute('aria-label', `Slide ${idx + 1}`);
+          dot.addEventListener('click', () => update(idx));
+          dotsRoot.appendChild(dot);
+          dots.push(dot);
+        });
+      }
+      update(0);
+      setInterval(() => update((current + 1) % slides.length), interval);
+    }
+
+    initCarousel('.page-hero-classes .hero-carousel', '.page-hero-classes .carousel-dots');
+
+    // My Classes: fetch enrolled classes from server and render
+    async function loadMyClasses(){
+      const panel = document.getElementById('my-classes-panel');
+      if (!panel) return;
+      const listEl = document.getElementById('my-classes-list');
+      const emptyEl = panel.querySelector('.my-classes-empty');
+      const statsEl = panel.querySelector('.my-classes-stats');
+      const tabs = Array.from(panel.querySelectorAll('.my-classes-tabs .tab'));
+
+      let upcoming = [];
+      let completed = [];
+      let authed = true;
+      let currentTab = 0;
+
+      function renderList(items){
+        listEl.innerHTML='';
+        const today = new Date().toISOString().slice(0,10);
+        items.forEach(it => {
+          const item = document.createElement('div'); item.className='my-classes-item';
+          const left = document.createElement('div'); left.className='left';
+          const h4 = document.createElement('h4'); h4.textContent = it['class'];
+          const meta = document.createElement('div'); meta.className='meta';
+          const date = it.preferred_date ? new Date(it.preferred_date).toLocaleDateString() : 'No date';
+          const instructor = classesData[it['class']]?.instructor || 'TBA';
+          meta.textContent = `${date} · Instructor: ${instructor}`;
+          left.appendChild(h4); left.appendChild(meta);
+          const right = document.createElement('div'); right.className='actions';
+          const view = document.createElement('button'); view.className='btn'; view.type='button'; view.textContent='View';
+          view.addEventListener('click', () => {
+            showBookingModal(it);
+          });
+          right.appendChild(view);
+
+          const isUpcoming = it.preferred_date && it.preferred_date >= today;
+          if (isUpcoming) {
+            const cancel = document.createElement('button'); cancel.className='btn btn-outline'; cancel.type='button'; cancel.textContent='Cancel';
+            cancel.addEventListener('click', () => cancelBooking(it.id));
+            right.appendChild(cancel);
+          }
+
+          item.appendChild(left); item.appendChild(right);
+          listEl.appendChild(item);
+        });
+        emptyEl.style.display = listEl.children.length ? 'none' : 'flex';
+        listEl.style.display = listEl.children.length ? 'flex' : 'none';
+      }
+
+      function showSignIn(){
+        emptyEl.innerHTML = 'You are not signed in. <button class="auth-link" type="button" id="my-classes-signup">Sign up / Log in</button> to see your classes.';
+        const btn = document.getElementById('my-classes-signup');
+        if (btn) btn.addEventListener('click', () => showModal('signup'));
+        listEl.style.display = 'none';
+        emptyEl.style.display = 'flex';
+        statsEl.textContent = '0 upcoming · 0 completed';
+      }
+
+      function showTab(idx){
+        currentTab = idx;
+        tabs.forEach((x,i)=> x.classList.toggle('active', i===idx));
+        if (!authed) return showSignIn();
+        if (idx===0) renderList(upcoming);
+        else if (idx===1) renderList(completed);
+        else renderList([]); // cancelled not implemented
+      }
+
+      // always wire tabs so user can switch even if no data
+      tabs.forEach((t,i) => t.addEventListener('click', () => showTab(i)));
+
+      try{
+        const res = await fetch('actions/my_classes.php', {credentials: 'same-origin'});
+        if (res.status === 401) {
+          authed = false;
+          showSignIn();
+          return;
+        }
+        if (!res.ok) {
+          emptyEl.textContent = 'Unable to load classes.';
+          listEl.style.display = 'none';
+          emptyEl.style.display = 'flex';
+          return;
+        }
+        const data = await res.json();
+        if (!data || data.length === 0){
+          upcoming = [];
+          completed = [];
+          statsEl.textContent = '0 upcoming · 0 completed';
+          showTab(currentTab);
+          return;
+        }
+        const today = new Date().toISOString().slice(0,10);
+        upcoming = data.filter(d => !d.preferred_date || d.preferred_date >= today);
+        completed = data.filter(d => d.preferred_date && d.preferred_date < today);
+        statsEl.textContent = `${upcoming.length} upcoming · ${completed.length} completed`;
+        showTab(currentTab);
+      }catch(err){
+        emptyEl.textContent = 'Unable to load classes.';
+        listEl.style.display = 'none';
+        emptyEl.style.display = 'flex';
+      }
+    }
+    loadMyClasses();
+
+    applyUserInitials();
+    attachUserMenu();
+    applyQueryState();
+  </script>
+</body>
+</html>

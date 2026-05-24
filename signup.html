@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sign Up — Straight To The Point</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="Straight To The Point logo"><span class="logo-text">Straight to the Point</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-web" href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-shell centered-shell">
+    <section class="auth-card">
+      <h1>Create Account</h1>
+      <p>Register to save your bookings and access the range faster.</p>
+      <form action="actions/signup.php" method="post">
+        <div class="form-row">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required>
+          <p class="field-hint">Use 8+ chars, one uppercase letter, one number and one special character.</p>
+        </div>
+        <div class="form-row">
+          <label for="confirm_password">Confirm Password</label>
+          <input id="confirm_password" name="confirm_password" type="password" required>
+        </div>
+        <div class="form-row">
+          <label for="archery_status">Archery Status</label>
+          <select id="archery_status" name="archery_status" required>
+            <option value="">Select your level</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Experienced">Experienced</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <button class="btn cta" type="submit">Sign Up</button>
+        </div>
+      </form>
+      <p class="small-copy">Already have an account? <a href="login.html">Login</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer simple-footer">
+    <div class="container footer-inner">
+      <p>© Straight To The Point</p>
+    </div>
+  </footer>
+</body>
+</html>
